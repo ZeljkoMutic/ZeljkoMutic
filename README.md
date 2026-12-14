@@ -68,15 +68,6 @@
 ![MCP](https://img.shields.io/badge/MCP_Servers-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Fine-tuning](https://img.shields.io/badge/LLM_Fine--Tuning-FF6F00?style=flat-square&logo=pytorch&logoColor=white)
 
-## 📌 Fun stuff on my profile
-
-| Project | What it is |
-| --- | --- |
-| [**jms**](https://github.com/ZeljkoMutic/jms) | A configurable CMS driven by JSON Schema |
-| [**wow-guild-helper-jms**](https://github.com/ZeljkoMutic/wow-guild-helper-jms) | Tooling for running a World of Warcraft guild |
-| [**TicTacToeMultiplayer**](https://github.com/ZeljkoMutic/TicTacToeMultiplayer) | Real-time multiplayer tic-tac-toe in TypeScript |
-| [**Learning-Rust**](https://github.com/ZeljkoMutic/Learning-Rust) | My notes and experiments while learning Rust 🦀 |
-| [**Minesweeper-prog2**](https://github.com/ZeljkoMutic/Minesweeper-prog2) | Classic Minesweeper written in C, from my uni days |
 
 ## 📊 GitHub stats
 
